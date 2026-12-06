@@ -12,8 +12,9 @@ metadata:
   labels:
     app.kubernetes.io/name: pf-status-relay-operator
   name: pflacpmonitor-sample
+  namespace: openshift-pf-status-relay-operator
 spec:
-  interface:
+  interfaces:
   - eth0
   - eth1
   pollingInterval: 1000
