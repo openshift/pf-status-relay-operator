@@ -3,7 +3,12 @@ kind: PFLACPMonitor
 metadata:
   labels:
     app.kubernetes.io/name: pf-status-relay-operator
-    app.kubernetes.io/managed-by: kustomize
   name: pflacpmonitor-sample
+  namespace: openshift-pf-status-relay-operator
 spec:
-  # TODO(user): Add fields here
+  interfaces:
+  - eth0
+  - eth1
+  pollingInterval: 1000
+  nodeSelector:
+    node-role.kubernetes.io/worker: ""
